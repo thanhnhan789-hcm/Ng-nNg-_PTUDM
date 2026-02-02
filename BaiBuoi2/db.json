@@ -1,0 +1,65 @@
+{
+    "$schema": "./node_modules/json-server/schema.json",
+    "posts": [
+      {
+        "id": "1",
+        "title": "a title",
+        "views": 100,
+        "isDeleted": false
+      },
+      {
+        "id": "2",
+        "title": "another title",
+        "views": 200,
+        "isDeleted": false
+      },
+      {
+        "id": "3",
+        "title": "another titlee",
+        "views": 300,
+        "isDeleted": false
+      },
+      {
+        "id": "4",
+        "title": "haha",
+        "views": 700,
+        "isDeleted": false
+      },
+      {
+        "id": "5",
+        "title": "hohio",
+        "views": 900,
+        "isDeleted": false
+      },
+      {
+        "id": "7",
+        "title": "Ngao",
+        "views": 32,
+        "isDeleted": false
+      },
+      {
+        "id": "10",
+        "title": "Mu",
+        "views": 1000,
+        "isDeleted": false
+      }
+    ],
+    "comments": [
+      {
+        "id": "1",
+        "text": "a comment about post 1",
+        "postId": "1",
+        "isDeleted": false
+      },
+      {
+        "id": "2",
+        "text": "another comment about post 1",
+        "postId": "1",
+        "isDeleted": false
+      }
+    ],
+    "profile": {
+      "name": "typicode"
+    }
+  }
+  
